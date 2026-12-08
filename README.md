@@ -1,0 +1,1 @@
+# GST_RECO_DESKTOP
